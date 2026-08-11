@@ -24,12 +24,12 @@ export function AddItemForm({ onAdd }: AddItemFormProps) {
         value={text}
         onChange={(e) => setText(e.target.value)}
         placeholder="공부 항목 이름 (예: 수학)"
-        className="flex-1 rounded border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+        className="flex-1 rounded border border-gray-300 px-3 py-2 text-sm transition-shadow duration-150 focus:outline-none focus:ring-2 focus:ring-blue-400"
       />
       <button
         type="submit"
         disabled={!canSubmit}
-        className="rounded bg-blue-600 px-4 py-2 text-sm font-medium text-white disabled:opacity-40 disabled:cursor-not-allowed"
+        className="rounded bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-transform duration-150 hover:enabled:scale-105 active:enabled:scale-95 disabled:opacity-40 disabled:cursor-not-allowed"
       >
         추가
       </button>
